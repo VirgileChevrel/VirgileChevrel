@@ -1,6 +1,6 @@
 # Salut, moi c'est Virgile ! 👋
 
-**28 ans | Photographe 📸 | Technicien Informatique chez ACF Expertise 💻**
+**29 ans | Photographe 📸 | Technicien Informatique chez ACF Expertise 💻**
 
 Basé à **Saint-Flour**, je jongle entre la technique pure et la créativité. Quand je ne dépanne pas des parcs informatiques, je suis derrière un objectif ou en train de monter du contenu vidéo. 🎬
 
